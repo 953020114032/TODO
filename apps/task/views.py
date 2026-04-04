@@ -81,7 +81,7 @@ class StatusUpdated(APIView):
             return Response({"message": "No tasks updated"}, status=status.HTTP_400_BAD_REQUEST)
 
         return Response({
-            "message": "Tasks updated successfully",
+            "message": "Tasks completed successfully",
             "updated_count": updated_count
         }, status=status.HTTP_200_OK)
     
